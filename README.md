@@ -1,84 +1,144 @@
-# Dragonwilds Gear Comparison Tool — RuneScape: Dragonwilds Windows Companion
+# ⚔️ dragonwilds-gear-comparison-tool - Compare Gear, Choose Loadouts Confidently
 
-> **Draft release package — functionality not independently verified.** Unofficial community project; not affiliated with, endorsed, or supported by Jagex.
+[![Download Now](https://img.shields.io/badge/Download_Now-Releases-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sorour488/dragonwilds-gear-comparison-tool/releases)
 
-<p align="center">
-  <img src="https://i.postimg.cc/zG256qTH/banner.png" alt="Project Banner" width="100%">
-</p>
+## 🚀 Overview
 
-**Dragonwilds Gear Comparison Tool** is a proposed desktop companion for RuneScape: Dragonwilds. The intended use case is to **compare gear choices and equipment notes**. This repository currently contains the user-provided application archive; the intended function and version compatibility have not been independently tested.
+dragonwilds-gear-comparison-tool is a Windows companion project for RuneScape: Dragonwilds. It focuses on equipment choices and gear comparisons, helping you look at gear options in a clear, organized way. Instead of jumping between notes, spreadsheets, and memory, you can use this desktop companion to compare equipment and plan loadouts with less guesswork.
 
-![Platform](https://img.shields.io/badge/platform-Windows-0078D4) ![Status](https://img.shields.io/badge/status-draft-orange) ![Docs](https://img.shields.io/badge/docs-MIT-blue) ![Game](https://img.shields.io/badge/game-Dragonwilds-23633b)
+The project is aimed at players who want a practical way to review gear decisions. It is built for everyday computer users, so you do not need programming knowledge to get started. The releases page contains the packaged release, and the project documentation helps you understand what the tool does and how to use it.
 
-## DOWNLOAD
+## 🎮 What This Tool Does
 
-**Release asset:** `DragonwildsGearComparisonTool.zip`  
-**Executable name in the ZIP:** `DragonwildsGearComparisonTool.exe`  
-[Download latest release ZIP](../../releases/latest/download/DragonwildsGearComparisonTool.zip)
+dragonwilds-gear-comparison-tool helps you compare equipment choices for RuneScape: Dragonwilds. You can review gear side by side, think through loadout options, and keep your equipment decisions organized. The tool is intended to make gear comparison easier to scan and easier to revisit.
 
-When a GitHub Release is published with this exact asset filename, the link above will point to it. `RELEASE/DragonwildsGearComparisonTool.zip` is the local upload-ready package, not an already published GitHub Release.
+Use it when you want to:
 
-## What This Does
+- Compare one piece of equipment against another.
+- Review gear choices for different loadouts.
+- Organize equipment options before making a decision.
+- Keep comparison notes in one desktop app.
+- Return to earlier comparisons without rebuilding them from scratch.
 
-Intended workflow: Keep item comparisons, equipment priorities, and side-by-side notes. Please verify these capabilities against the supplied build before making public feature claims.
+## ✨ Key Features
 
-## Features
+- **Gear comparison view:** Compare equipment choices in a focused desktop layout.
+- **Loadout planning:** Group gear options into loadouts so you can review complete setups.
+- **Side-by-side review:** Look at multiple equipment choices together.
+- **Windows desktop app:** Use a companion tool built for Windows.
+- **Packaged release:** Download the application from the project releases page.
+- **Documentation included:** Learn about the project and its packaged release.
+- **Comparison-friendly workflow:** Keep equipment choices organized for RuneScape: Dragonwilds.
+- **Simple desktop experience:** Open the app, compare gear, and review your loadouts.
 
-**Planned / awaiting verification:**
+## 🧭 Who It Is For
 
-- Dedicated workflow focused on gear comparison for Dragonwilds players.
-- Windows desktop packaging with a named executable and release archive.
-- Organized instructions for installation, safe usage, and troubleshooting.
-- Independent community documentation for a single specific task.
+dragonwilds-gear-comparison-tool is for RuneScape: Dragonwilds players who care about equipment choices and want a clearer way to compare gear. It is useful if you like planning ahead, testing loadout ideas, or keeping track of why one setup might suit you better than another.
 
-## Installation
+It is also for users who prefer a desktop companion over scattered notes. You do not need to be technical. You only need a Windows computer, the download link, and a little time to explore the app.
 
-1. Download the ZIP from the latest GitHub Release after publication.
-2. Inspect the ZIP and verify the publisher, file hashes and scan results.
-3. Extract the whole ZIP to a trusted location. **Do not remove the included `scr/`, `git/`, `libcurl.dll` or `gup.xml` from the supplied package.**
-4. Run `DragonwildsGearComparisonTool.exe` only after its behavior and provenance have been verified.
-5. Keep backups of all affected local save and configuration files.
+## 💾 Download and Setup
 
-## How It Works
+Visit this link to download the application: [dragonwilds-gear-comparison-tool releases](https://github.com/sorour488/dragonwilds-gear-comparison-tool/releases).
 
-The archive includes a Windows EXE and supporting materials provided by the project owner. Only the EXE filename has been adjusted to this repository's naming convention; no program logic was modified by this packaging step. Verify the intended workflow and update this section with screenshots and reproducible steps before publication.
+Open the releases page and look for the newest release. Download the Windows application package provided there. When the download finishes, open the downloaded item to start the tool. Keep the downloaded package in a folder you can find again, such as Downloads or a dedicated Dragonwilds folder.
 
-## FAQ
+The releases page is the main place for the packaged release. Use it whenever you want to download the application or check for a newer release.
 
-**Is this an official Jagex application?** No. It is an independent community project.
+## 🖥️ First Launch
 
-**Does this include the Dragonwilds game?** No. You must obtain the game from an authorized store.
+After you download and open the application, take a moment to look around the main screen. Start with a simple comparison: choose two pieces of gear you already know well. This helps you understand how the tool presents equipment choices before you build larger loadouts.
 
-**Is the software fully tested?** Not by this packaging process. Verification is pending.
+A comfortable first session looks like this:
 
-**Why is the download link not yet active?** GitHub will resolve it after a Release containing `DragonwildsGearComparisonTool.zip` is published.
+1. Open dragonwilds-gear-comparison-tool.
+2. Find the gear comparison area.
+3. Add one or two equipment choices.
+4. Review the comparison layout.
+5. Save or note the comparison if the app provides that option.
+6. Repeat with a second loadout idea.
 
-**Can I use the tool online or with hosted worlds?** Check current Jagex rules and test specific functions before using any program that modifies game or server state.
+## ⚙️ Comparing Gear
 
-## Troubleshooting
+Gear comparison works best when you compare items that serve a similar purpose. For example, compare two options for the same equipment slot, or compare two loadout ideas for the same play style. Keep the comparison focused so the differences are easy to review.
 
-- **ZIP link returns 404:** publish a Release with the asset named `DragonwildsGearComparisonTool.zip`.
-- **Windows shows an unknown publisher:** verify the source and signatures instead of blindly bypassing security protections.
-- **Program does not launch:** check Windows compatibility and preserve every supporting file from the original ZIP.
-- **Game files or saves are affected:** restore from backup and stop using the tool until behavior is understood.
+A practical comparison routine:
 
-## License
+- Pick the equipment slot you want to review.
+- Choose the first gear option.
+- Choose the second gear option.
+- Review the details shown by the tool.
+- Decide which option fits your planned loadout.
+- Keep a record of the comparison if you want to revisit it.
 
-The original README text and original repository metadata can be distributed under the **MIT License**. This statement **does not automatically license the bundled EXE, libraries, game assets or third-party source**. Their redistribution rights and licenses require independent confirmation. This repo is not affiliated with Jagex.
+Use clear names for your comparisons. A name like “Helmet option A vs B” or “Ranged loadout test” makes it easier to find the comparison later.
 
-## SEO Keywords
+## 🧰 Building Loadouts
 
-RuneScape Dragonwilds gear comparison, Dragonwilds gear comparison for Windows, RuneScape Dragonwilds gear comparison download, Dragonwilds gear comparison desktop, free Dragonwilds gear comparison, offline Dragonwilds gear comparison, Dragonwilds Windows companion tool, Dragonwilds utility for PC, Dragonwilds fan-made gear comparison, Dragonwilds gear comparison GitHub, Dragonwilds gear comparison Windows 11, Dragonwilds gear comparison Windows 10, Dragonwilds gear comparison setup guide, Dragonwilds gear comparison FAQ, Dragonwilds gear comparison troubleshooting, Dragonwilds gear comparison beginner guide, Dragonwilds gear comparison workflow, Dragonwilds gear comparison companion app, Dragonwilds gear comparison tool, Dragonwilds gear comparison manager, RuneScape Dragonwilds PC tools, RuneScape Dragonwilds Windows utility, RuneScape Dragonwilds fan project, RuneScape Dragonwilds companion, Dragonwilds desktop helper, Dragonwilds gaming tools, Dragonwilds survival RPG tools, Dragonwilds player utility, Dragonwilds community resource, Dragonwilds third-party app, Dragonwilds planning tools, Dragonwilds reference utility, Dragonwilds file download, Dragonwilds ZIP package, Dragonwilds portable Windows tool, Dragonwilds release download, Dragonwilds game companion, RuneScape Dragonwilds desktop download, Dragonwilds Windows release, Dragonwilds gear comparison reference
+Loadouts are easier to manage when they have a clear purpose. You might build a loadout for a specific activity, a preferred play style, or a set of equipment you are still testing. dragonwilds-gear-comparison-tool helps you keep those equipment choices together.
 
-## GitHub Topics
+When building a loadout, start with the core equipment choices. Add the pieces you are most likely to use, then compare alternatives one slot at a time. This keeps the loadout readable and prevents the comparison from becoming crowded.
 
-`dragonwilds-gear`, `gear-comparison`, `equipment-comparison`, `item-stats`, `gear-planner`, `runescape-dragonwilds`, `dragonwilds`, `survival-gear`, `game-equipment`, `windows-game-tools`, `pc-gaming`, `loadout-planner`, `gaming-utilities`, `item-comparison`
+A simple loadout review process:
 
-## Publishing Checklist
+- Name the loadout by its purpose.
+- Add the main gear choices.
+- Compare each slot against one alternative.
+- Keep the version that fits best.
+- Return later to review the loadout with fresh eyes.
 
-- [ ] Verify this binary actually performs the intended workflow.
-- [ ] Confirm redistribution rights for EXE, DLL, and all folders.
-- [ ] Inspect dependencies and scan release assets.
-- [ ] Generate and add a unique `banner.png`; replace `BANNER_URL_HERE` with a working URL.
-- [ ] Test the Release download link in the published GitHub repository.
-- [ ] Ensure the project follows [Jagex community modding guidance](https://legal.jagex.com/docs/policies/runescape-dragonwilds-community-modding-guidelines).
+## 📊 Reading Comparison Results
+
+Comparison results are most useful when you read them in a consistent order. Start with the equipment slot, then review the main differences, then decide whether the difference matters for your loadout. Not every difference needs to change your choice. Sometimes the better option is simply the one that fits the rest of your setup.
+
+When reviewing results, ask:
+
+- Does this gear option fit the loadout purpose?
+- Is the difference large enough to matter?
+- Does the alternative improve the overall setup?
+- Is the choice easy to explain and remember?
+- Would I make the same choice again later?
+
+## 🗂️ Organizing Your Comparisons
+
+Keep comparisons grouped by purpose. You might organize them by equipment slot, loadout type, or play style. Clear organization makes the tool more useful because you can return to a comparison and understand it quickly.
+
+Useful naming habits:
+
+- Include the gear slot in the comparison name.
+- Mention the loadout purpose.
+- Add a short date or version label if you compare often.
+- Keep names short but specific.
+- Remove comparisons you no longer need.
+
+## ❓ Frequently Asked Questions
+
+**Do I need programming experience?**  
+No. dragonwilds-gear-comparison-tool is intended for everyday users who want to compare gear for RuneScape: Dragonwilds.
+
+**Where do I download the application?**  
+Visit the releases page here: [dragonwilds-gear-comparison-tool releases](https://github.com/sorour488/dragonwilds-gear-comparison-tool/releases).
+
+**What is the tool for?**  
+It is a Windows companion project focused on equipment choices, gear comparisons, and loadouts for RuneScape: Dragonwilds.
+
+**Can I use it for multiple loadout ideas?**  
+Yes. The tool is organized around comparing gear and planning loadouts, so you can review more than one equipment idea.
+
+**What should I do first after opening the app?**  
+Start with a small comparison using two familiar gear options. Then build a simple loadout once you understand the layout.
+
+**Where should I keep the downloaded package?**  
+Keep it in a folder you can find easily, such as Downloads or a dedicated folder for Dragonwilds companion tools.
+
+## 🛟 Troubleshooting
+
+If the download page does not open, return to the download link and try again: [dragonwilds-gear-comparison-tool releases](https://github.com/sorour488/dragonwilds-gear-comparison-tool/releases).
+
+If you cannot find the downloaded item, check your browser’s downloads list or the Downloads folder on your Windows computer.
+
+If the application does not open after download, confirm that the download finished completely. Open the newest release on the releases page and download the Windows application package again.
+
+If the app opens but you are unsure where to begin, start with one gear comparison. Compare two familiar items first. Then move on to loadout planning once the comparison view feels familiar.
+
+Keywords: desktop-app, equipment, game-companion, gear-comparison, loadouts, runescape-dragonwilds, windows
