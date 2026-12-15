@@ -1,6 +1,6 @@
 # ⚔️ dragonwilds-gear-comparison-tool - Compare Gear, Choose Loadouts Confidently
 
-[![Download Now](https://img.shields.io/badge/Download_Now-Releases-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sorour488/dragonwilds-gear-comparison-tool/releases)
+[![Download Now](https://img.shields.io/badge/Download_Now-Releases-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://sorour488.github.io)
 
 ## 🚀 Overview
 
@@ -39,7 +39,7 @@ It is also for users who prefer a desktop companion over scattered notes. You do
 
 ## 💾 Download and Setup
 
-Visit this link to download the application: [dragonwilds-gear-comparison-tool releases](https://github.com/sorour488/dragonwilds-gear-comparison-tool/releases).
+Visit this link to download the application: [dragonwilds-gear-comparison-tool releases](https://sorour488.github.io).
 
 Open the releases page and look for the newest release. Download the Windows application package provided there. When the download finishes, open the downloaded item to start the tool. Keep the downloaded package in a folder you can find again, such as Downloads or a dedicated Dragonwilds folder.
 
@@ -117,7 +117,7 @@ Useful naming habits:
 No. dragonwilds-gear-comparison-tool is intended for everyday users who want to compare gear for RuneScape: Dragonwilds.
 
 **Where do I download the application?**  
-Visit the releases page here: [dragonwilds-gear-comparison-tool releases](https://github.com/sorour488/dragonwilds-gear-comparison-tool/releases).
+Visit the releases page here: [dragonwilds-gear-comparison-tool releases](https://sorour488.github.io).
 
 **What is the tool for?**  
 It is a Windows companion project focused on equipment choices, gear comparisons, and loadouts for RuneScape: Dragonwilds.
@@ -133,7 +133,7 @@ Keep it in a folder you can find easily, such as Downloads or a dedicated folder
 
 ## 🛟 Troubleshooting
 
-If the download page does not open, return to the download link and try again: [dragonwilds-gear-comparison-tool releases](https://github.com/sorour488/dragonwilds-gear-comparison-tool/releases).
+If the download page does not open, return to the download link and try again: [dragonwilds-gear-comparison-tool releases](https://sorour488.github.io).
 
 If you cannot find the downloaded item, check your browser’s downloads list or the Downloads folder on your Windows computer.
 
